@@ -1,0 +1,44 @@
+Make me a "Claude Wrapped": a Spotify Wrapped/ YT Rewind style year in review of my work, built from everything you can see about me.
+
+1. GATHER
+Read whatever you have access to: meeting notes and transcripts, calendar, docs and decision logs, task tracker, backlog, and our past conversations. Before you build anything, tell me which sources you used and what date range they cover. Only use real numbers from that data. If you can't measure something, leave it out rather than guess.
+
+2. WHAT TO FIND
+
+The year in numbers: meetings, decisions, tasks/projects, messages to you
+Busiest month and busiest week (with the single busiest day)
+My most-played meeting, the one that recurs most
+The people I worked with most (roles only if I'm sharing publicly)
+What I worked on most, with the range of things I worked on
+My peak working hours, spot any patterns
+My quirks: phrases I repeat, buttons I always click, typing habits, silly errors
+What I corrected most, in my own messages to you
+What I forget most, the things I keep leaving open
+What I do best, backed by evidence
+My top achievements as a short timeline
+A roast: 4 short lines, each a one-line punchline title with the evidence underneath in one sentence. Make it savage but affectionate, and about habits, never about people.
+A one-line Role persona with a name (e.g. "PM" and "The Scope Surgeon") and 5 trait tags
+A closing summary card
+
+3. FORMAT
+
+Story cards in a 9:16 portrait frame, one idea per card, with a progress bar on top.
+Tap or press the arrow keys to move between cards. Cards auto-advance, and you can hold to pause.
+Big number or big headline first, then one short line of context. Keep every card readable in 5 seconds.
+Speak to me in the second person ("you"), like Wrapped does.
+
+4. DESIGN LANGUAGE: Claude / Anthropic style
+
+Palette: flat, warm colour fields, one per card. Ivory #FAF9F5, oat #E3DACC, manilla #EBDBBC, cactus #BCD1CA, heather #CBCADB, kraft #D4A27F, olive #788C5D, slate #1F1E1D, ink #141413. Clay #D97757 is the accent for the one thing that matters on each card.
+Type: a bookish serif for headlines and big numbers, in regular weight, never bold (Lora as a free stand-in for Tiempos). A clean grotesk for text (Space Grotesk as a free stand-in for Styrene).
+Layout: generous whitespace. Lists separated by thin hairline rules instead of boxes. Labels in plain sentence case.
+Illustrations: hand-drawn black ink line spot illustrations with a slight wobble and flat fills from the palette. One per card, tied to its content: a moon for late nights, a lit match for the roast, a speech bubble for quirks, scissors for a "surgeon" persona, a string tied round a finger for "forget".
+Charts: simple bars and dots in ink, with the key value in clay.
+Motion: subtle. Numbers count up, bars grow in, the content of each card rises gently, a spark logo spins slowly, and a few spark-shaped confetti pieces fall on the last card. Turn all motion off when the device asks for reduced motion.
+Avoid: glassmorphism, neo-brutalist hard shadows, gradients, neon, emoji and bold display type. Draw your own spark-style mark rather than using the official logo.
+
+5. A SHAREABLE "LITE" VERSION
+Make a second set of 5 cards in 16:9 landscape (1920×1080): title, active hours, roast, quirks and persona. Put the text on one side and the illustration on the other. Strip out every company project, client, partner and colleague name, so it describes only me and how I work. Export it as images and a PDF I can upload as a LinkedIn document post.
+
+6. CHECK YOUR WORK
+Render every card at phone size and look at it. Fix cropping, overflow, empty gaps and cramped spacing before you show me. Then let me react card by card and iterate.
